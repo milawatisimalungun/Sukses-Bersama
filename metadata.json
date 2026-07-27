@@ -1,0 +1,6 @@
+{
+  "name": "SUKSES BERSAMA",
+  "description": "Aplikasi Koperasi Simpan Pinjam untuk pengelolaan data nasabah, simpanan, pinjaman, dan cicilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
